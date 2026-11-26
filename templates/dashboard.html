@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard">
+
+    <h2>Welcome {{ current_user.fullname }}</h2>
+
+    <br>
+
+    <a href="/builder" class="btn">
+        + Create New CV
+    </a>
+
+    <br><br>
+
+    <h3>My CVs</h3>
+
+    <div class="cv-list">
+
+        <div class="card">
+            Internship CV
+        </div>
+
+        <div class="card">
+            Scholarship CV
+        </div>
+
+        <div class="card">
+            Graduate CV
+        </div>
+
+    </div>
+
+    <br>
+
+    <a href="/logout" class="btn">
+        Logout
+    </a>
+
+</div>
+
+{% endblock %}
